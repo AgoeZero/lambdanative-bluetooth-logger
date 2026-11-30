@@ -83,3 +83,9 @@ jobs:
       with:
         name: BluetoothLogger
         path: ~/.cache/lambdanative/packages/*.apk
+
+    - name: Upload static site to Pages
+      uses: actions/upload-pages-artifact@v4
+      with:
+        path: website
+
